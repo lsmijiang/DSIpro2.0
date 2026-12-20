@@ -53,14 +53,14 @@ A MATLAB toolbox for **Distributed Scatterer Interferometry (DS-InSAR)** time-se
 
 ## Test Data
 
-To keep `git clone` fast and lightweight, the test datasets are hosted as assets in [GitHub Releases (`v2.0`)](https://github.com/lsmijiang/DSIpro2.0/releases/tag/v2.0).
+To keep `git clone` fast and lightweight, the test datasets are hosted as assets in [GitHub Releases (`V2.0`)](https://github.com/lsmijiang/DSIpro2.0/releases/tag/V2.0).
 
 The datasets consist of **20 Sentinel-1 TOPS acquisitions** (September 2019 – May 2020) over Enshi City, Hubei Province, China, preprocessed in **GAMMA big-endian binary format** (`.rmli`, `.rmli.par`, `.diff`):
 
 | Archive | Description | Image Size | Zip Size | Uncompressed |
 | --- | --- | --- | --- | --- |
-| [`DSIpro2.0_data_ML.zip`](https://github.com/lsmijiang/DSIpro2.0/releases/download/v2.0/DSIpro2.0_data_ML.zip) | 5-look (1×5) intensity & differential interferogram stack | 1000 × 500 × 20 | ~103 MB | ~115 MB |
-| [`DSIpro2.0_data_SL.zip`](https://github.com/lsmijiang/DSIpro2.0/releases/download/v2.0/DSIpro2.0_data_SL.zip) | Single-look intensity & differential interferogram stack | 1000 × 2500 × 20 | ~491 MB | ~575 MB |
+| [`DSIpro2.0_data_ML.zip`](https://github.com/lsmijiang/DSIpro2.0/releases/download/V2.0/DSIpro2.0_data_ML.zip) | 5-look (1×5) intensity & differential interferogram stack | 1000 × 500 × 20 | ~103 MB | ~115 MB |
+| [`DSIpro2.0_data_SL.zip`](https://github.com/lsmijiang/DSIpro2.0/releases/download/V2.0/DSIpro2.0_data_SL.zip) | Single-look intensity & differential interferogram stack | 1000 × 2500 × 20 | ~491 MB | ~575 MB |
 
 Download one or both archives and extract them into `data/` so that the directory layout looks like:
 

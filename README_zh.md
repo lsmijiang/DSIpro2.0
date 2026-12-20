@@ -53,14 +53,14 @@
 
 ## 测试数据
 
-为保持 `git clone` 轻快，测试数据托管在 [GitHub Releases（`v2.0`）](https://github.com/lsmijiang/DSIpro2.0/releases/tag/v2.0) 附件中。
+为保持 `git clone` 轻快，测试数据托管在 [GitHub Releases（`V2.0`）](https://github.com/lsmijiang/DSIpro2.0/releases/tag/V2.0) 附件中。
 
 测试数据为中国湖北恩施地区 **20 期 Sentinel-1 TOPS 影像**（2019 年 9 月 – 2020 年 5 月），采用 **GAMMA 大端序二进制格式**（`.rmli`、`.rmli.par`、`.diff`）预处理：
 
 | 压缩包 | 说明 | 影像尺寸 | 压缩包大小 | 解压后大小 |
 | --- | --- | --- | --- | --- |
-| [`DSIpro2.0_data_ML.zip`](https://github.com/lsmijiang/DSIpro2.0/releases/download/v2.0/DSIpro2.0_data_ML.zip) | 5 视（1×5）强度与差分干涉图堆栈 | 1000 × 500 × 20 | ~103 MB | ~115 MB |
-| [`DSIpro2.0_data_SL.zip`](https://github.com/lsmijiang/DSIpro2.0/releases/download/v2.0/DSIpro2.0_data_SL.zip) | 单视强度与差分干涉图堆栈 | 1000 × 2500 × 20 | ~491 MB | ~575 MB |
+| [`DSIpro2.0_data_ML.zip`](https://github.com/lsmijiang/DSIpro2.0/releases/download/V2.0/DSIpro2.0_data_ML.zip) | 5 视（1×5）强度与差分干涉图堆栈 | 1000 × 500 × 20 | ~103 MB | ~115 MB |
+| [`DSIpro2.0_data_SL.zip`](https://github.com/lsmijiang/DSIpro2.0/releases/download/V2.0/DSIpro2.0_data_SL.zip) | 单视强度与差分干涉图堆栈 | 1000 × 2500 × 20 | ~491 MB | ~575 MB |
 
 下载其中一个或两个压缩包并解压到 `data/` 目录下，目录结构应为：
 
