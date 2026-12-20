@@ -1,0 +1,74 @@
+cff-version: 1.2.0
+title: "DSIpro"
+message: "If you use this software in your research, please cite the preferred paper and related references below."
+type: software
+version: "2.0"
+date-released: 2026-12-20
+license: GPL-3.0
+repository-code: "https://github.com/lsmijiang/DSIpro2.0"
+keywords:
+  - InSAR
+  - DS-InSAR
+  - time-series-insar
+  - phase-linking
+  - coherence-estimation
+  - SAR
+  - MATLAB
+  - remote-sensing
+authors:
+  - family-names: Jiang
+    given-names: Mi
+    affiliation: "Central South University"
+    email: jiangmi@csu.edu.cn
+preferred-citation:
+  type: article
+  title: "Distributed Scatterer Interferometry With the Refinement of Spatiotemporal Coherence"
+  authors:
+    - family-names: Jiang
+      given-names: Mi
+    - family-names: Monti-Guarnieri
+      given-names: Andrea
+  journal: "IEEE Transactions on Geoscience and Remote Sensing"
+  year: 2020
+  volume: 58
+  issue: 6
+  start: 3977
+  end: 3987
+  doi: "10.1109/TGRS.2019.2960007"
+references:
+  - type: article
+    title: "Fast Statistically Homogeneous Pixel Selection for Covariance Matrix Estimation for Multitemporal InSAR"
+    authors:
+      - family-names: Jiang
+        given-names: Mi
+      - family-names: Ding
+        given-names: Xiaoli
+      - family-names: Hanssen
+        given-names: Ramon
+      - family-names: Malhotra
+        given-names: Rakesh
+      - family-names: Chang
+        given-names: Ling
+    journal: "IEEE Transactions on Geoscience and Remote Sensing"
+    year: 2015
+    volume: 53
+    issue: 3
+    start: 1213
+    end: 1224
+    doi: "10.1109/TGRS.2014.2336237"
+  - type: article
+    title: "Hybrid Approach for Unbiased Coherence Estimation for Multi-Temporal InSAR"
+    authors:
+      - family-names: Jiang
+        given-names: Mi
+      - family-names: Ding
+        given-names: Xiaoli
+      - family-names: Li
+        given-names: Zhiwei
+    journal: "IEEE Transactions on Geoscience and Remote Sensing"
+    year: 2014
+    volume: 52
+    issue: 5
+    start: 2459
+    end: 2473
+    doi: "10.1109/TGRS.2013.2261996"
